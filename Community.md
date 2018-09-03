@@ -7,7 +7,7 @@ The Community class is the base class in which all other objects are stored by r
 When initialised, the class creates empty lists to keep track of the references to families in the simulation and community wide events.
 
 ### The Date
-In the simulation, time is measured in [[seasons]], of which there are four in a year. So, the date is stored as an amount of season starting from 0. To create the displayed date, this is added to the base year (a [[config]] value) which is purely cosmetic.
+In the simulation, time is measured in seasons, of which there are four in a year: Spring, Summer, Autumn, and Winter. So, the date is stored as an amount of season starting from 0. To create the displayed date, this is added to the base year (a [[config]] value) which is purely cosmetic.
 
 ### Initial person generation
 
@@ -79,7 +79,7 @@ An interaction can, at the moment, be one of three things:
 - A **deep talk**
 - An **argument**
 
-A quick chat or deep talk occur when person A gets on with person B and vice versa (something that is decided in the Person class's `likes` method, which is explained on the [[Person]] page).
+A quick chat or deep talk occur when person A gets on well with person B and vice versa (something that is decided in the Person class's `likes` method, which is explained on the [[Person]] page).
 
 A quick chat is more likely than a deep talk, with probabilities defined in the config file. For both of these interactions, the rapport of the initiator with the target is updated by a base value multiplied by the '[[Cap]]' value (which is itself decreased by a config value for scaling). The target also gains the same amount of rapport, except decreased by a modifier, to reflect how the person generating an interaction will gain more rapport with a person than the person will with them.
 
