@@ -12,5 +12,5 @@ This is based on the following rules:
 - If person B is more extroverted than person A, the nicer person B is, the more likely person A is to like them
 - The more neurotic person B is, the less likely person A is to like them...
 - **Except**, since agreeableness is a measure of how trusting someone is, the more agreeable person A is, the less they will care about person B's neuroticism
-- The closer in openness person A and B are, the more likely person A is to like B
-- The closer in conscientiousness person A and B are, the more likely person A is to like B
+- The closer in openness people A and B are, the more likely person A is to like B
+- The closer in conscientiousness people A and B are, the more likely person A is to like B
