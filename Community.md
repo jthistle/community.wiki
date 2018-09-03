@@ -37,7 +37,7 @@ These are generated in the community class. These are based on chances defined i
 
 - **Harsh winter** - this is a random seasonal event, occurring only in the winter. Everyone in the community receives the 'cold' mood modifier, and the `harshWinter` flag is set. This flag reduces yields in Autumn by another config modifier, and is reset every winter if a harsh winter isn't triggered.
 
-- **Invading army** - this prevents communities from getting too large, triggering if the number of families  crosses a set value in the config file. It can be disabled by setting this value to an extremely high number. The invading army will kill off a set number of families (another config value). This is unforgiving and merciless. No one in a killed-off family is spared.
+- **Invading army** - this prevents communities from getting too large, triggering if the number of families  crosses a set value in the config file. It can be disabled by setting this value to 0. The invading army will kill off a set number of families (another config value). This is unforgiving and merciless. No one in a killed-off family is spared.
 
 #### `families` and `deadFamilies`
 
