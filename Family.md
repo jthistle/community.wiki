@@ -24,9 +24,11 @@ Upon death, this method is called by the Person object to its parent family. The
 
 As with other classes, this is the core method of the class. When it is called by the community class, it is passed the community's `harshWinter` flag.
 
+The first thing the method does is to call the passTime method of each person in the family individually.
+
 ### Food generation
 
-The first thing that is done is to update the family's food stores. 
+The next thing that is done is to update the family's food stores. 
 
 In the case that the family is a family of farmers, if the current season is Autumn, the harvest is done. Each adult and every child above working age (a config value) generates food for the family during the harvest. A single yield modifier is generated from a randomly generated number (based on a gaussian distribution truncated between 0.8 - 1.2). If the `harshWinter` flag is set, this modifier is reduced by a multiplier set in the config file. Food is then increased for each adult and working child (adults yield more food than children, however). If the ending yield modifier was greater than 1, the harvest is deemed good, and this results in the addition of the 'good harvest' mood modifier for every person in the family.
 
