@@ -47,7 +47,7 @@ The families list holds references to all families with alive people in them. Wh
 
 Social interactions are also generated in the passTime method. Generation works by going through every person in the community in turn - the person becomes the **initiator** of the interaction. There is a minimum age, set in the config file, for being an initiator. This initiator will initiate a number of interactions (1-10) based on their extroversion attribute:
 
-     interactions = ceil(E*10)
+![Equation](https://latex.codecogs.com/gif.latex?interactions&space;=&space;\left&space;\lceil&space;E&space;\cdot&space;10&space;\right&space;\rceil)
 
 For every interaction generated, the following process is used:
 
