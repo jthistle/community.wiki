@@ -1,5 +1,9 @@
 [[Home]]
-**Main classes**
+
+#### Main classes
+
 [[Community]]
+
 [[Family]]
+
 [[Person]]
