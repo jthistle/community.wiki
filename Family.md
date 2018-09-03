@@ -22,10 +22,28 @@ Upon death, this method is called by the Person object to its parent family. The
 
 ## The passTime method
 
-As with other classes, this is the core method of the class. When it is called by the community class, it is passed the community's `harshWinter` flag. The first thing that is done is to update the family's food stores. 
+As with other classes, this is the core method of the class. When it is called by the community class, it is passed the community's `harshWinter` flag.
+
+### Food generation
+
+The first thing that is done is to update the family's food stores. 
 
 In the case that the family is a family of farmers, if the current season is Autumn, the harvest is done. Each adult and every child above working age (a config value) generates food for the family during the harvest. A single yield modifier is generated from a randomly generated number (based on a gaussian distribution truncated between 0.8 - 1.2). If the `harshWinter` flag is set, this modifier is reduced by a multiplier set in the config file. Food is then increased for each adult and working child (adults yield more food than children, however). If the ending yield modifier was greater than 1, the harvest is deemed good, and this results in the addition of the 'good harvest' mood modifier for every person in the family.
 
 In the case that the family is a merchant family, only adults can produce food. However, merchant families generate food every season. How much food each adult generates is a function of a intelligence. Instead of a yield modifier, an income modifier is generated, using another random gaussian distribution truncated between 0.5 and 1.5. An intelligence modifier, a number between -0.5 and 0.5, is generated from the person's intelligence - 0.5. Where M(income) is the income modifier, M(intelligence) is the income modifier, and Income(base) is the base income, the formula is:
 
 ![equation](https://latex.codecogs.com/gif.latex?food&space;=&space;(Income_{base}&space;\cdot&space;M_{income})&space;&plus;&space;(Income_{base}&space;\cdot&space;M_{intelligence}))
+
+### Food allocation
+
+Food is then allocated between all people in the family, prioritising children over adults.
+
+Depending on how much food each person has received, they are given one of the modifiers out of: nourished, hungry, malnourished, and starving.
+
+If the family is a merchant family, and they end with more food than they started, everyone in the family gains the 'made a profit' modifier.
+
+Food storage is limited so that families don't end up stockpiling massive amounts of food, and is limited by the number of people in the family multiplied by a config modifier.
+
+***
+
+This ends the summary of the passTime method, and the Family class as a whole.
