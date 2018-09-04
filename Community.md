@@ -39,6 +39,8 @@ These are generated in the community class. These are based on chances defined i
 
 - **Invading army** - this prevents communities from getting too large, triggering if the number of families  crosses a set value in the config file. It can be disabled by setting this value to 0. The invading army will kill off a set number of families (another config value). This is unforgiving and merciless. No one in a killed-off family is spared.
 
+- **Family joins** - the opposite of invading army, this prevents communities from getting too small, triggering if the number of families falls below a set value in the config file. It can be disabled by setting it to 0. A number of families defined in the config file will join in this event.
+
 #### `families` and `deadFamilies`
 
 The families list holds references to all families with alive people in them. When someone dies, they aren't removed from the family, rather held in a different list of dead people. The deadFamilies list, then, holds references to all families which contain no alive people. This allows the community class to generate the graveyard, while still stopping the [[interface]] from displaying the families with no one in.
